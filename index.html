@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Электрик Макеевка | Услуги электрика</title>
+    <style>
+        :root {
+            --primary: #f39c12;
+            --dark: #1a1a1d;
+            --gray: #2c3e50;
+            --light: #ecf0f1;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--light);
+            background-color: var(--dark);
+            line-height: 1.6;
+        }
+
+        .hero-section {
+            position: relative;
+            height: 100vh;
+            min-height: 600px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .hero-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 1;
+            filter: brightness(0.6);
+        }
+
+        .hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, rgba(26, 26, 29, 0.8), rgba(26, 26, 29, 0.95));
+            z-index: 2;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 3;
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: var(--dark);
+            padding: 15px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background 0.3s, transform 0.2s;
+            box-shadow: 0 4px 15px rgba(243, 156, 18, 0.4);
+        }
+
+        .btn:hover {
+            background-color: #d35400;
+            transform: scale(1.05);
+        }
+
+        .nav-bar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(26, 26, 29, 0.95);
+            padding: 15px 0;
+            z-index: 100;
+            border-bottom: 2px solid var(--primary);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--light);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .phone-link {
+            color: var(--primary);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            color: var(--primary);
+            text-transform: uppercase;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--gray);
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 5px solid var(--primary);
+        }
+
+        .service-card h3 {
+            margin-top: 0;
+            color: var(--primary);
+        }
+
+        .conditions {
+            background: #232328;
+            padding: 40px;
+            border-radius: 10px;
+            margin-top: 50px;
+        }
+
+        .conditions ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .conditions li {
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            background: var(--dark);
+            text-align: center;
+            padding: 40px 20px;
+            color: #7f8c8d;
+            border-top: 1px solid #333;
+        }
+
+        @media (max-width: 768px) {
+            h1 { font-size: 2rem; }
+            .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="nav-bar">
+        <div class="nav-container">
+            <div class="logo" style="font-weight: bold; color: var(--primary);">ЭЛЕКТРИК ПРО</div>
+            <div class="nav-links">
+                <a href="#about">О мастере</a>
+                <a href="#services">Услуги</a>
+                <a href="#conditions">Условия</a>
+                <a href="#contacts">Контакты</a>
+            </div>
+            <a href="tel:+79498570433" class="phone-link">+7 (949) 857-04-33</a>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="Электромонтаж" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Профессиональный электрик</h1>
+            <p class="subtitle">Макеевка, Харцызск, Зугрэс, Иловайск<br>Опыт 17 лет. Гарантия качества.</p>
+            <a href="tel:+79498570433" class="btn">Заказать выезд</a>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <h2 class="section-title">О мастере</h2>
+        <div style="background: var(--gray); padding: 40px; border-radius: 10px; text-align: center;">
+            <p style="font-size: 1.2rem;">Дипломированный электрик с опытом 17 лет — устраню любую проблему с электрикой в квартире, доме или офисе.</p>
+            <br>
+            <p>Бесплатная консультация и выезд на замер. Работаю честно, по договору, даю гарантию на все работы.</p>
+            <br>
+            <p>🛠️ Работаю с квартирами, частными домами, офисами, общепитом, промышленными объектами и открытой территорией.</p>
+        </div>
+    </section>
+
+    <section id="services" class="container">
+        <h2 class="section-title">Выполняемые работы</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>⚡ Аварийный выезд</h3>
+                <p>Пропал свет, выбивает автомат, запах горелого, искрит розетка, замкнула проводка.</p>
+            </div>
+            <div class="service-card">
+                <h3>⚡ Электропроводка</h3>
+                <p>Полная или частичная замена, прокладка кабеля (в штробе, коробах, плинтусе), негорючий кабель, СИП.</p>
+            </div>
+            <div class="service-card">
+                <h3>⚡ Монтаж щитов</h3>
+                <p>Монтаж и подключение распределительного щита, устройство ниши, сборка щита с проваркой.</p>
+            </div>
+            <div class="service-card">
+                <h3>⚡ Освещение</h3>
+                <p>Люстры, бра, точечные светильники, светодиодная лента, ландшафтное освещение.</p>
+            </div>
+            <div class="service-card">
+                <h3>⚡ Слаботочные сети</h3>
+                <p>Видеонаблюдение, домофон, сигнализация, интернет, ТВ, компьютерная розетка.</p>
+            </div>
+            <div class="service-card">
+                <h3>⚡ Отдельные линии</h3>
+                <p>Кондиционер, бойлер, электроплита 220В/380В, варочная поверхность, духовой шкаф.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="conditions" class="container">
+        <h2 class="section-title">Что включено в работу</h2>
+        <div class="conditions">
+            <h3 style="color: var(--light); margin-top: 0;">В стоимость входит:</h3>
+            <ul>
+                <li>🔹 Диагностика и поиск неисправности (мультиметр, сканер скрытой проводки).</li>
+                <li>🔹 Согласование объёма и плана работ.</li>
+                <li>🔹 Готов закупить материалы по необходимости.</li>
+                <li>🔹 Работа по договору.</li>
+            </ul>
+
+            <h3 style="color: var(--light); margin-top: 40px;">Условия сотрудничества:</h3>
+            <ul>
+                <li>💳 Оплата: полная или частичная предоплата, поэтапная оплата, постоплата.</li>
+                <li>📞 На связи ежедневно с 09:00 до 22:00 (доступен видеозвонок).</li>
+                <li>👷 Работаю один или бригадой 2–4 человека.</li>
+            </ul>
+        </div>
+    </section>
+
+    <footer id="contacts">
+        <p>Для расчёта стоимости напишите: тип работ, объект и адрес, объём.</p>
+        <br>
+        <a href="tel:+79498570433" style="font-size: 1.5rem; color: var(--primary); text-decoration: none; font-weight: bold;">+7 (949) 857-04-33</a>
+        <br><br>
+        <p>Макеевка, Харцызск, Зугрэс, Иловайск</p>
+        <p>&copy; 2024 Электрик Про. Все права защищены.</p>
+    </footer>
+
+</body>
+</html>
