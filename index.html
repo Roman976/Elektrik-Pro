@@ -224,6 +224,32 @@
 }
 h1, h2, h3 { font-family: 'Unbounded', sans-serif; letter-spacing: 0.02em; }
 h1 { font-size: clamp(1.1rem, 3.8vw, 2.2rem) !important; letter-spacing: normal; word-break: normal; padding-left: 16px; padding-right: 16px; }
+/* === мобильные исправления === */
+@media (max-width: 768px) {
+  .nav-bar {
+    flex-wrap: wrap;
+    padding: 8px 12px;
+  }
+  .logo {
+    font-size: 22px !important;
+    white-space: nowrap;
+    width: 100%;
+  }
+  .phone-link {
+    font-size: 15px !important;
+    white-space: nowrap;      /* номер не переносится по цифрам */
+  }
+  .nav-links {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  h1 {
+    font-size: clamp(1.4rem, 6.5vw, 2.2rem) !important;
+    word-break: normal;
+    hyphens: auto;
+  }
+}
+
 </style>
 </head>
 <body>
